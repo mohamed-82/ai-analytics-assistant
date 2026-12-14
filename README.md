@@ -196,12 +196,6 @@ I worked on building the **AI Analytics Pipeline**, connecting the main componen
 
 ---
 
-## 👥 Team
-
-Developed as part of a Machine Learning course project.
-
-- **Instructor:** [Instructor Name]
-- **Team Members:** [Member 1] · [Member 2] · [Member 3] · [Your Name]
 
 ---
 
